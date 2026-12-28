@@ -25,6 +25,11 @@ updates:
       - dependency-name: "*"
         update-types:
           - "version-update:semver-major"
+      # The locked 2.x tracing packages declare a peer range below 1.10.0, so a
+      # lock with API 1.10.0 fails `npm ci`. Remove this entry when the
+      # development packages move to OpenTelemetry 3.x.
+      - dependency-name: "@opentelemetry/api"
+        versions: [">=1.10.0"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
