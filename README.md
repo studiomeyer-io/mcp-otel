@@ -1,5 +1,7 @@
 <!-- studiomeyer-mcp-stack-banner:start -->
-> **Part of the [StudioMeyer MCP Stack](https://studiomeyer.io)** — Built in Mallorca 🌴 · ⭐ if you use it
+> **[More than memory. A brain for your AI.](https://studiomeyer.io)** · [studiomeyer.io](https://studiomeyer.io)
+>
+> Connects the dots. Learns from mistakes. Catches contradictions.
 <!-- studiomeyer-mcp-stack-banner:end -->
 
 # mcp-otel
@@ -135,7 +137,7 @@ sdk.start();
 
 ## Runnable example
 
-A zero-infrastructure example (in-memory exporter, prints the span tree) lives in [`examples/connected-trace.mjs`](./examples/connected-trace.mjs):
+An example that needs no server (in-memory exporter, prints the span tree) lives in [`examples/connected-trace.mjs`](./examples/connected-trace.mjs):
 
 ```bash
 npm run build
