@@ -12,6 +12,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Refresh locked transitive dependencies within the existing manifest ranges. Build before typecheck because package self-imports in examples resolve generated declarations.
 - The checked install/build/typecheck and 96 tests pass. All-dependency and production audits report zero findings.
 - Retain OpenTelemetry API 1.9.1 with the supported 2.x tracing packages. The proposed 1.10.0 lock update conflicts with their declared peer range below 1.10.0 and fails a clean install; no peer checks are bypassed.
+- Accept `@opentelemetry/core` 3.x next to 2.x. An install beside OpenTelemetry 3 no longer prints a peer dependency warning or adds a second copy of `@opentelemetry/core`. Installs pinned to API 1.9.x keep core 2.x. OpenTelemetry 3 itself asks for Node 22.15 or newer.
+- Development and CI stay on the 2.x tracing packages, and Dependabot no longer proposes API 1.10.0 for them.
 
 ### Fixed
 
